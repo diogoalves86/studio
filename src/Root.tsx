@@ -39,6 +39,7 @@ import {OlhaPraLente, LENTE_DURACAO} from './videos/olha-pra-lente';
 import {TresPlanos, PLANOS_DURACAO} from './videos/tres-planos';
 import {PrimeiroSegundo, SEGUNDO_DURACAO} from './videos/primeiro-segundo';
 import {CameraDeBaixo, BAIXO_DURACAO} from './videos/camera-de-baixo';
+import {LegendaEscondida, LEGENDA_DURACAO} from './videos/legenda-escondida';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -156,6 +157,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="034-na-minha-maquina">
       <Composition id="NaMinhaMaquina" component={NaMinhaMaquina} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MAQUINA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="037-legenda-escondida">
+      <Composition id="LegendaEscondida" component={LegendaEscondida} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(LEGENDA_DURACAO * FPS)} />
     </Folder>
   </>
 );
