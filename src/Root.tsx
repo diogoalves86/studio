@@ -41,6 +41,7 @@ import {PrimeiroSegundo, SEGUNDO_DURACAO} from './videos/primeiro-segundo';
 import {CameraDeBaixo, BAIXO_DURACAO} from './videos/camera-de-baixo';
 import {LegendaEscondida, LEGENDA_DURACAO} from './videos/legenda-escondida';
 import {FundoBaguncado, FUNDO_DURACAO} from './videos/fundo-baguncado';
+import {FinalArrastado, FINAL_DURACAO} from './videos/final-arrastado';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -164,6 +165,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="039-fundo-baguncado">
       <Composition id="FundoBaguncado" component={FundoBaguncado} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(FUNDO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="040-final-arrastado">
+      <Composition id="FinalArrastado" component={FinalArrastado} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(FINAL_DURACAO * FPS)} />
     </Folder>
   </>
 );
