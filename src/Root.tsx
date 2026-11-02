@@ -46,6 +46,7 @@ import {LenteSuja, LENTE_SUJA_DURACAO} from './videos/lente-suja';
 import {RoupaListrada, ROUPA_LISTRADA_DURACAO} from './videos/roupa-listrada';
 import {MuletaNaFala, MULETA_NA_FALA_DURACAO} from './videos/muleta-na-fala';
 import {QualidadeNoUpload, QUALIDADE_NO_UPLOAD_DURACAO} from './videos/qualidade-no-upload';
+import {CameraDeTras, CAMERA_DE_TRAS_DURACAO} from './videos/camera-de-tras';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -184,6 +185,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="044-qualidade-no-upload">
       <Composition id="QualidadeNoUpload" component={QualidadeNoUpload} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(QUALIDADE_NO_UPLOAD_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="045-camera-de-tras">
+      <Composition id="CameraDeTras" component={CameraDeTras} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(CAMERA_DE_TRAS_DURACAO * FPS)} />
     </Folder>
   </>
 );
