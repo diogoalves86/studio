@@ -44,6 +44,7 @@ import {FundoBaguncado, FUNDO_DURACAO} from './videos/fundo-baguncado';
 import {FinalArrastado, FINAL_DURACAO} from './videos/final-arrastado';
 import {LenteSuja, LENTE_SUJA_DURACAO} from './videos/lente-suja';
 import {RoupaListrada, ROUPA_LISTRADA_DURACAO} from './videos/roupa-listrada';
+import {MuletaNaFala, MULETA_NA_FALA_DURACAO} from './videos/muleta-na-fala';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -176,6 +177,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="042-roupa-listrada">
       <Composition id="RoupaListrada" component={RoupaListrada} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(ROUPA_LISTRADA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="043-muleta-na-fala">
+      <Composition id="MuletaNaFala" component={MuletaNaFala} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MULETA_NA_FALA_DURACAO * FPS)} />
     </Folder>
   </>
 );
