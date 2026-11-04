@@ -49,6 +49,7 @@ import {QualidadeNoUpload, QUALIDADE_NO_UPLOAD_DURACAO} from './videos/qualidade
 import {CameraDeTras, CAMERA_DE_TRAS_DURACAO} from './videos/camera-de-tras';
 import {ProvaSocial, PROVA_SOCIAL_DURACAO} from './videos/prova-social';
 import {PrecoNoDirect, PRECO_NO_DIRECT_DURACAO} from './videos/preco-no-direct';
+import {CapaNaGrade, CAPA_NA_GRADE_DURACAO} from './videos/capa-na-grade';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -196,6 +197,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="047-preco-no-direct">
       <Composition id="PrecoNoDirect" component={PrecoNoDirect} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PRECO_NO_DIRECT_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="048-capa-na-grade">
+      <Composition id="CapaNaGrade" component={CapaNaGrade} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(CAPA_NA_GRADE_DURACAO * FPS)} />
     </Folder>
   </>
 );
