@@ -48,6 +48,7 @@ import {MuletaNaFala, MULETA_NA_FALA_DURACAO} from './videos/muleta-na-fala';
 import {QualidadeNoUpload, QUALIDADE_NO_UPLOAD_DURACAO} from './videos/qualidade-no-upload';
 import {CameraDeTras, CAMERA_DE_TRAS_DURACAO} from './videos/camera-de-tras';
 import {ProvaSocial, PROVA_SOCIAL_DURACAO} from './videos/prova-social';
+import {PrecoNoDirect, PRECO_NO_DIRECT_DURACAO} from './videos/preco-no-direct';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -192,6 +193,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="046-prova-social">
       <Composition id="ProvaSocial" component={ProvaSocial} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PROVA_SOCIAL_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="047-preco-no-direct">
+      <Composition id="PrecoNoDirect" component={PrecoNoDirect} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PRECO_NO_DIRECT_DURACAO * FPS)} />
     </Folder>
   </>
 );
