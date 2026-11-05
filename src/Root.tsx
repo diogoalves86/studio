@@ -50,6 +50,8 @@ import {CameraDeTras, CAMERA_DE_TRAS_DURACAO} from './videos/camera-de-tras';
 import {ProvaSocial, PROVA_SOCIAL_DURACAO} from './videos/prova-social';
 import {PrecoNoDirect, PRECO_NO_DIRECT_DURACAO} from './videos/preco-no-direct';
 import {CapaNaGrade, CAPA_NA_GRADE_DURACAO} from './videos/capa-na-grade';
+import {BordaPreta, BORDA_PRETA_DURACAO} from './videos/borda-preta';
+import {MostraOProcesso, MOSTRA_O_PROCESSO_DURACAO} from './videos/mostra-o-processo';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -200,6 +202,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="048-capa-na-grade">
       <Composition id="CapaNaGrade" component={CapaNaGrade} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(CAPA_NA_GRADE_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="049-borda-preta">
+      <Composition id="BordaPreta" component={BordaPreta} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(BORDA_PRETA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="050-mostra-o-processo">
+      <Composition id="MostraOProcesso" component={MostraOProcesso} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MOSTRA_O_PROCESSO_DURACAO * FPS)} />
     </Folder>
   </>
 );
