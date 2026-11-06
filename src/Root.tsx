@@ -52,6 +52,8 @@ import {PrecoNoDirect, PRECO_NO_DIRECT_DURACAO} from './videos/preco-no-direct';
 import {CapaNaGrade, CAPA_NA_GRADE_DURACAO} from './videos/capa-na-grade';
 import {BordaPreta, BORDA_PRETA_DURACAO} from './videos/borda-preta';
 import {MostraOProcesso, MOSTRA_O_PROCESSO_DURACAO} from './videos/mostra-o-processo';
+import {GenteNova, GENTE_NOVA_DURACAO} from './videos/gente-nova';
+import {MusicaPorCima, MUSICA_POR_CIMA_DURACAO} from './videos/musica-por-cima';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -208,6 +210,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="050-mostra-o-processo">
       <Composition id="MostraOProcesso" component={MostraOProcesso} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MOSTRA_O_PROCESSO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="051-gente-nova">
+      <Composition id="GenteNova" component={GenteNova} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(GENTE_NOVA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="052-musica-por-cima">
+      <Composition id="MusicaPorCima" component={MusicaPorCima} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MUSICA_POR_CIMA_DURACAO * FPS)} />
     </Folder>
   </>
 );
