@@ -1,7 +1,7 @@
 # 051. Gente nova: plano
 
 - **Gerado pela tarefa agendada** `digo-reels-diario-tarde` em 06/11/2026, ~9h36–10h05 (sem aprovação prévia do plano, dos stills nem do vídeo, como autorizado só para essa tarefa). Roteiro em [roteiro.md](roteiro.md).
-- **Horário de publicação: 19h00**
+- **Horário de publicação: 19h00** (previsto pela tarefa; publicado às 10h13 a pedido do Diogo, ver fim)
 - **Gaveta: F (números que importam).** Últimas três: 048 D (capa na grade), 049 B (borda preta), 050 C (mostra o processo). E, F e G estavam livres; A também (última no 045, fora dos últimos 4), mas o Diogo pediu variedade fora da gravação. F não aparecia desde o 016 (faz a conta).
 - **Família de gancho: 6 (teste rápido).**
 
@@ -32,4 +32,4 @@
 - **Créditos Higgsfield:** saldo no início do dia **49,50** (nada gasto hoje antes). Estimado 7,45 (voz 0,46 + 2,99, clipe 4). **Real: 7,45** (transações de 06/11/2026 12:38–12:40 UTC). Saldo depois **42,05**. Dia: 7,45 de 18.
 - **Áudio final:** −13,7 LUFS integrado, pico −2,1 dBTP, LRA 1,3 LU (bruto −15,3 LUFS; ganho +1,6 dB e limitador 0,78). 1080×1920, 30 fps, h264 + AAC estéreo, **43,4 s**.
 - **Arquivos:** `edicoes/051. gente-nova/gente-nova_final.mp4` e `edicoes/051. gente-nova/legenda.md`.
-- **Publicação: NÃO FEITA.** O Digo Social MCP não está disponível nesta sessão (sem `criar_post`/`link_upload_direto`), então o vídeo não foi agendado no Instagram nem no TikTok e nem ficou como rascunho. Pronto para o Diogo publicar às 19h00.
+- **Publicação:** a execução agendada ficou sem o Digo Social MCP; o Diogo reconectou às ~10h e pediu para publicar o 051 na hora. Publicado em **06/11/2026 às 10h13** (Instagram, postId `b7d60a48-ed68-4282-aa3d-705d0780ab54`, https://www.instagram.com/reel/DfZrYTyDHLD/; o primeiro envio deu timeout do Instagram e o Digo publicou sozinho na nova tentativa) e às 10h07 no TikTok (postId `280ddd77-c63f-4096-8a7a-3892f5c75414`). Mídia `contas/be043d48…/uploads/2026/11/06/eec095ea….mp4`. Como nos anteriores, o Digo acrescentou "Comente qual ponto faz mais sentido para a sua rotina." no fim da legenda.

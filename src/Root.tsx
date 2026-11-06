@@ -54,6 +54,8 @@ import {BordaPreta, BORDA_PRETA_DURACAO} from './videos/borda-preta';
 import {MostraOProcesso, MOSTRA_O_PROCESSO_DURACAO} from './videos/mostra-o-processo';
 import {GenteNova, GENTE_NOVA_DURACAO} from './videos/gente-nova';
 import {MusicaPorCima, MUSICA_POR_CIMA_DURACAO} from './videos/musica-por-cima';
+import {SegundaMensagem, SEGUNDA_MENSAGEM_DURACAO} from './videos/segunda-mensagem';
+import {Postura, POSTURA_DURACAO} from './videos/postura';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -216,6 +218,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="052-musica-por-cima">
       <Composition id="MusicaPorCima" component={MusicaPorCima} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MUSICA_POR_CIMA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="053-segunda-mensagem">
+      <Composition id="SegundaMensagem" component={SegundaMensagem} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(SEGUNDA_MENSAGEM_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="054-postura">
+      <Composition id="Postura" component={Postura} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(POSTURA_DURACAO * FPS)} />
     </Folder>
   </>
 );

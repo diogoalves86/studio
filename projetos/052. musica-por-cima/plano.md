@@ -31,3 +31,4 @@
 - **Créditos Higgsfield:** saldo no início deste vídeo **42,05** (7,45 gastos hoje no 051). Estimado 7,45 (voz 0,46 + 2,99, clipe 4). **Real: 7,45** (transações de 06/11/2026 12:52–12:54 UTC). Saldo final **34,60**. Dia: 14,90 de 18.
 - **Áudio final:** −13,7 LUFS integrado, pico −2,1 dBTP, LRA 2,2 LU (bruto −15,3 LUFS; ganho +1,6 dB e limitador 0,78). 1080×1920, 30 fps, h264 + AAC estéreo, **44,4 s**.
 - **Arquivos:** `edicoes/052. musica-por-cima/musica-por-cima_final.mp4` e `edicoes/052. musica-por-cima/legenda.md`.
+- **Publicação:** a pedido do Diogo (06/11, ~10h), agendado para **06/11/2026 às 13h00** (16:00 UTC) no lugar das 21h. Instagram postId `29631378-f2c0-4e6c-9c36-48c6b0f0b129`, TikTok postId `a56c837c-357a-4ecf-bf6e-a76c76896cbe`, status `agendado` (`listar_posts`). Mídia `contas/be043d48…/uploads/2026/11/06/ca86bf79….mp4`.
