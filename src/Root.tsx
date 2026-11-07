@@ -56,6 +56,8 @@ import {GenteNova, GENTE_NOVA_DURACAO} from './videos/gente-nova';
 import {MusicaPorCima, MUSICA_POR_CIMA_DURACAO} from './videos/musica-por-cima';
 import {SegundaMensagem, SEGUNDA_MENSAGEM_DURACAO} from './videos/segunda-mensagem';
 import {Postura, POSTURA_DURACAO} from './videos/postura';
+import {ReelsNoGoogle, REELS_NO_GOOGLE_DURACAO} from './videos/reels-no-google';
+import {GraficoDeRetencao, GRAFICO_DE_RETENCAO_DURACAO} from './videos/grafico-de-retencao';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -224,6 +226,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="054-postura">
       <Composition id="Postura" component={Postura} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(POSTURA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="055-reels-no-google">
+      <Composition id="ReelsNoGoogle" component={ReelsNoGoogle} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(REELS_NO_GOOGLE_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="056-grafico-de-retencao">
+      <Composition id="GraficoDeRetencao" component={GraficoDeRetencao} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(GRAFICO_DE_RETENCAO_DURACAO * FPS)} />
     </Folder>
   </>
 );
