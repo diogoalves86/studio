@@ -1,0 +1,28 @@
+{
+ "saida": "video/narracao.wav",
+ "mapa": "transcricao/narracao",
+ "trechos": [
+  {
+   "nome": "a",
+   "audio": "hf/voz_gancho_ritmo.wav",
+   "transcricao": "transcricao/voz_gancho_ritmo"
+  },
+  {
+   "nome": "meio",
+   "audio": "hf/voz_meio_ritmo.wav",
+   "transcricao": "transcricao/voz_meio_ritmo"
+  },
+  {
+   "nome": "b",
+   "audio": "hf/voz_cta_ritmo.wav",
+   "transcricao": "transcricao/voz_cta_ritmo"
+  }
+ ],
+ "clipes": {
+  "b": {
+   "video": "hf/avatar_B.mp4",
+   "transcricao": "transcricao/avatar_B",
+   "saida": "hf/sync_B.mp4"
+  }
+ }
+}

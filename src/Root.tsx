@@ -58,6 +58,8 @@ import {SegundaMensagem, SEGUNDA_MENSAGEM_DURACAO} from './videos/segunda-mensag
 import {Postura, POSTURA_DURACAO} from './videos/postura';
 import {ReelsNoGoogle, REELS_NO_GOOGLE_DURACAO} from './videos/reels-no-google';
 import {GraficoDeRetencao, GRAFICO_DE_RETENCAO_DURACAO} from './videos/grafico-de-retencao';
+import {RespostasSalvas, RESPOSTAS_SALVAS_DURACAO} from './videos/respostas-salvas';
+import {TextoQueSome, TEXTO_QUE_SOME_DURACAO} from './videos/texto-que-some';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 
 const FPS = 30;
@@ -232,6 +234,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="056-grafico-de-retencao">
       <Composition id="GraficoDeRetencao" component={GraficoDeRetencao} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(GRAFICO_DE_RETENCAO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="057-respostas-salvas">
+      <Composition id="RespostasSalvas" component={RespostasSalvas} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(RESPOSTAS_SALVAS_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="058-texto-que-some">
+      <Composition id="TextoQueSome" component={TextoQueSome} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(TEXTO_QUE_SOME_DURACAO * FPS)} />
     </Folder>
   </>
 );
