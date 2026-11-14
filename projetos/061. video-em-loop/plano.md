@@ -1,7 +1,7 @@
 # 061. Vídeo em loop: plano
 
 - **Gerado pela tarefa agendada** `digo-reels-diario-tarde` em 13/11/2026, ~10h05–10h40 (vídeo 2 do dia). Roteiro em [roteiro.md](roteiro.md).
-- **Horário de publicação: 21h00** (13/11/2026).
+- **Horário de publicação: 13h00 de 15/11/2026** (era 21h00 de 13/11; a execução de 13/11 parou antes de agendar). Reagendado a pedido do Diogo em 14/11, às 13h, para não ocupar os horários 19h/21h da tarefa agendada de 15/11.
 - **Gaveta: G (formato e edição).** Contando o 060 como último vídeo, as três últimas são 057 E, 058 D, 060 B → proibidas E, D, B. Permitidas: A, C, G. Pela regra do vídeo 2 (segunda melhor permitida **ou** uma com pouca amostra), escolhi **G, pouca amostra** (1 vídeo maduro, o 052, nota ~0,8; ele subiu de 192 para 264 no Instagram desde 12/11). A seria a segunda melhor (~1,19, 12 vídeos), mas é a gaveta mais usada do canal (o Diogo pediu menos repetição em 02/11) e os temas de gravação que restam são variações de vídeos já feitos (eco/microfone já estava no 026).
 - **Família de gancho: 4 (pergunta que cutuca).** Proibidas: 1 (058) e 5 (060). A 4 tem a melhor nota (2,66, 2 vídeos).
 
@@ -35,4 +35,6 @@ Mesma coleta do 060 de hoje (13/11/2026, ~9h37): tabela, medianas e lições em 
 - **Arquivos:** `edicoes/061. video-em-loop/video-em-loop_final.mp4` e `edicoes/061. video-em-loop/legenda.md`.
 
 ## Publicação (Digo Social MCP)
-- (preenchido depois do agendamento)
+- A execução de 13/11 renderizou o vídeo, mas parou antes de agendar (não publicado em 13/11).
+- Agendado em 14/11/2026 ~11h35, a pedido do Diogo, para **15/11/2026 às 13h00** (16:00 UTC). Instagram @digo.social (`instagram_reel`) postId `a388e822-44ba-4143-b439-b4dadfba838c`; TikTok @digo.social (`tiktok_video`) postId `6b616056-4c05-478e-8745-8b21c27670b5`. Status `agendado` nos dois (`ver_post`).
+- Mídia `contas/be043d48…/uploads/2026/11/14/9efd89a8-3b84-47b9-bb1a-46656012283f.mp4`.
