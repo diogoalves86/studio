@@ -64,6 +64,8 @@ import {IscaDeEngajamento, ISCA_DE_ENGAJAMENTO_DURACAO} from './videos/isca-de-e
 import {VideoEmLoop, VIDEO_EM_LOOP_DURACAO} from './videos/video-em-loop';
 import {AudioNoDirect, AUDIO_NO_DIRECT_DURACAO} from './videos/audio-no-direct';
 import {ZoomDoCelular, ZOOM_DO_CELULAR_DURACAO} from './videos/zoom-do-celular';
+import {RecomendarNoFacebook, RECOMENDAR_NO_FACEBOOK_DURACAO} from './videos/recomendar-no-facebook';
+import {SerieNoPerfil, SERIE_NO_PERFIL_DURACAO} from './videos/serie-no-perfil';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -257,6 +259,12 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="063-zoom-do-celular">
       <Composition id="ZoomDoCelular" component={ZoomDoCelular} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(ZOOM_DO_CELULAR_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="064-recomendar-no-facebook">
+      <Composition id="RecomendarNoFacebook" component={RecomendarNoFacebook} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(RECOMENDAR_NO_FACEBOOK_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="065-serie-no-perfil">
+      <Composition id="SerieNoPerfil" component={SerieNoPerfil} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(SERIE_NO_PERFIL_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
