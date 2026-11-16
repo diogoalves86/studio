@@ -66,6 +66,7 @@ import {AudioNoDirect, AUDIO_NO_DIRECT_DURACAO} from './videos/audio-no-direct';
 import {ZoomDoCelular, ZOOM_DO_CELULAR_DURACAO} from './videos/zoom-do-celular';
 import {RecomendarNoFacebook, RECOMENDAR_NO_FACEBOOK_DURACAO} from './videos/recomendar-no-facebook';
 import {SerieNoPerfil, SERIE_NO_PERFIL_DURACAO} from './videos/serie-no-perfil';
+import {LegendaQueDescreve, LEGENDA_QUE_DESCREVE_DURACAO} from './videos/legenda-que-descreve';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -265,6 +266,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="065-serie-no-perfil">
       <Composition id="SerieNoPerfil" component={SerieNoPerfil} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(SERIE_NO_PERFIL_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="066-legenda-que-descreve">
+      <Composition id="LegendaQueDescreve" component={LegendaQueDescreve} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(LEGENDA_QUE_DESCREVE_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
