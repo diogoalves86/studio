@@ -68,6 +68,7 @@ import {RecomendarNoFacebook, RECOMENDAR_NO_FACEBOOK_DURACAO} from './videos/rec
 import {SerieNoPerfil, SERIE_NO_PERFIL_DURACAO} from './videos/serie-no-perfil';
 import {LegendaQueDescreve, LEGENDA_QUE_DESCREVE_DURACAO} from './videos/legenda-que-descreve';
 import {ReclamacaoNoComentario, RECLAMACAO_NO_COMENTARIO_DURACAO} from './videos/reclamacao-no-comentario';
+import {NarracaoPorCima, NARRACAO_POR_CIMA_DURACAO} from './videos/narracao-por-cima';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -273,6 +274,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="067-reclamacao-no-comentario">
       <Composition id="ReclamacaoNoComentario" component={ReclamacaoNoComentario} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(RECLAMACAO_NO_COMENTARIO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="068-narracao-por-cima">
+      <Composition id="NarracaoPorCima" component={NarracaoPorCima} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(NARRACAO_POR_CIMA_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
