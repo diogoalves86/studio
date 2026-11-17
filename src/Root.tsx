@@ -69,6 +69,9 @@ import {SerieNoPerfil, SERIE_NO_PERFIL_DURACAO} from './videos/serie-no-perfil';
 import {LegendaQueDescreve, LEGENDA_QUE_DESCREVE_DURACAO} from './videos/legenda-que-descreve';
 import {ReclamacaoNoComentario, RECLAMACAO_NO_COMENTARIO_DURACAO} from './videos/reclamacao-no-comentario';
 import {NarracaoPorCima, NARRACAO_POR_CIMA_DURACAO} from './videos/narracao-por-cima';
+import {Favoritos, FAVORITOS_DURACAO} from './videos/favoritos';
+import {NaoPerturbe, NAO_PERTURBE_DURACAO} from './videos/nao-perturbe';
+import {PedidoDeDesconto, PEDIDO_DE_DESCONTO_DURACAO} from './videos/pedido-de-desconto';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -277,6 +280,15 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="068-narracao-por-cima">
       <Composition id="NarracaoPorCima" component={NarracaoPorCima} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(NARRACAO_POR_CIMA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="069-favoritos">
+      <Composition id="Favoritos" component={Favoritos} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(FAVORITOS_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="070-nao-perturbe">
+      <Composition id="NaoPerturbe" component={NaoPerturbe} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(NAO_PERTURBE_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="071-pedido-de-desconto">
+      <Composition id="PedidoDeDesconto" component={PedidoDeDesconto} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PEDIDO_DE_DESCONTO_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
