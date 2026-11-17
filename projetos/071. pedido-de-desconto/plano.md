@@ -2,7 +2,7 @@
 
 - **Gerado pela tarefa agendada** `digo-reels-diario-tarde` em 17/11/2026, ~10h13–10h25 (vídeo 3 do dia). Roteiro em [roteiro.md](roteiro.md).
 - **Horário de publicação: 21h00** (17/11/2026).
-- **Gaveta: E (vender e conversar).** As três últimas (contando os de hoje) são 068 G, 069 B e 070 A → proibidas G, B e A (A também pela regra de 1 a cada 4). Permitidas: **E 2,62 (4) · D 0,92 (2) · F 0,71 (2) · C 0,62 (3)**. A regra das 21h pede "terceira melhor ou pouca amostra" (seria F ou C); escolhi **E**, a melhor gaveta do canal, porque: o E só ficou permitido neste horário (às 13h e às 19h estava bloqueado pelo 067), todos os E até hoje saíram às 19h (horário e gaveta estão misturados na leitura) e este vídeo testa E fora das 19h. Desvio registrado para o Diogo decidir se mantém.
+- **Gaveta: E (vender e conversar).** As três últimas (contando os de hoje) são 068 G, 069 B e 070 A → proibidas G, B e A (A também pela regra de 1 a cada 4). Permitidas: **E 2,62 (4) · D 0,92 (2) · F 0,71 (2) · C 0,62 (3)**. A regra das 21h pede "terceira melhor ou pouca amostra" (seria F ou C); escolhi **E**, a melhor gaveta do canal, porque: o E só ficou permitido neste horário (às 13h e às 19h estava bloqueado pelo 067), todos os E até hoje saíram às 19h (horário e gaveta estão misturados na leitura) e este vídeo testa E fora das 19h. Desvio aprovado pelo Diogo em 17/11/2026 ("Pode manter").
 - **Família de gancho: 4 (pergunta que cutuca).** Proibidas: 7 (070) e 5 (069). A 4 tem a melhor nota (3,13) e é a dos E que estouraram (047, 053, 057).
 
 ## Leitura de desempenho
