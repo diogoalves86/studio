@@ -72,6 +72,9 @@ import {NarracaoPorCima, NARRACAO_POR_CIMA_DURACAO} from './videos/narracao-por-
 import {Favoritos, FAVORITOS_DURACAO} from './videos/favoritos';
 import {NaoPerturbe, NAO_PERTURBE_DURACAO} from './videos/nao-perturbe';
 import {PedidoDeDesconto, PEDIDO_DE_DESCONTO_DURACAO} from './videos/pedido-de-desconto';
+import {ModelosDoReels, MODELOS_DO_REELS_DURACAO} from './videos/modelos-do-reels';
+import {LegendaEmBloco, LEGENDA_EM_BLOCO_DURACAO} from './videos/legenda-em-bloco';
+import {TravaOFoco, TRAVA_O_FOCO_DURACAO} from './videos/trava-o-foco';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -289,6 +292,15 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="071-pedido-de-desconto">
       <Composition id="PedidoDeDesconto" component={PedidoDeDesconto} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PEDIDO_DE_DESCONTO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="072-modelos-do-reels">
+      <Composition id="ModelosDoReels" component={ModelosDoReels} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(MODELOS_DO_REELS_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="073-legenda-em-bloco">
+      <Composition id="LegendaEmBloco" component={LegendaEmBloco} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(LEGENDA_EM_BLOCO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="074-trava-o-foco">
+      <Composition id="TravaOFoco" component={TravaOFoco} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(TRAVA_O_FOCO_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />

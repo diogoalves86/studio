@@ -1,0 +1,789 @@
+{
+ "trechos": [
+  {
+   "nome": "a",
+   "inicio": 0.0,
+   "fim": 4.43
+  },
+  {
+   "nome": "meio",
+   "inicio": 4.43,
+   "fim": 35.334
+  },
+  {
+   "nome": "b",
+   "inicio": 35.334,
+   "fim": 39.48
+  }
+ ],
+ "palavras": [
+  {
+   "w": "Um",
+   "s": 0.0,
+   "e": 0.18,
+   "trecho": "a"
+  },
+  {
+   "w": "toque",
+   "s": 0.18,
+   "e": 0.46,
+   "trecho": "a"
+  },
+  {
+   "w": "de",
+   "s": 0.46,
+   "e": 0.6,
+   "trecho": "a"
+  },
+  {
+   "w": "dois",
+   "s": 0.6,
+   "e": 0.88,
+   "trecho": "a"
+  },
+  {
+   "w": "segundos",
+   "s": 0.88,
+   "e": 1.3,
+   "trecho": "a"
+  },
+  {
+   "w": "na",
+   "s": 1.3,
+   "e": 1.5,
+   "trecho": "a"
+  },
+  {
+   "w": "tela",
+   "s": 1.5,
+   "e": 1.82,
+   "trecho": "a"
+  },
+  {
+   "w": "deixa",
+   "s": 1.82,
+   "e": 2.24,
+   "trecho": "a"
+  },
+  {
+   "w": "o",
+   "s": 2.24,
+   "e": 2.38,
+   "trecho": "a"
+  },
+  {
+   "w": "seu",
+   "s": 2.38,
+   "e": 2.46,
+   "trecho": "a"
+  },
+  {
+   "w": "bolo",
+   "s": 2.46,
+   "e": 2.72,
+   "trecho": "a"
+  },
+  {
+   "w": "nítido",
+   "s": 2.72,
+   "e": 3.36,
+   "trecho": "a"
+  },
+  {
+   "w": "no",
+   "s": 3.36,
+   "e": 3.5,
+   "trecho": "a"
+  },
+  {
+   "w": "vídeo",
+   "s": 3.5,
+   "e": 3.76,
+   "trecho": "a"
+  },
+  {
+   "w": "inteiro.",
+   "s": 3.76,
+   "e": 4.24,
+   "trecho": "a"
+  },
+  {
+   "w": "Quando",
+   "s": 4.43,
+   "e": 4.59,
+   "trecho": "meio"
+  },
+  {
+   "w": "você",
+   "s": 4.59,
+   "e": 4.81,
+   "trecho": "meio"
+  },
+  {
+   "w": "chega",
+   "s": 4.81,
+   "e": 5.05,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 5.05,
+   "e": 5.13,
+   "trecho": "meio"
+  },
+  {
+   "w": "bolo",
+   "s": 5.13,
+   "e": 5.33,
+   "trecho": "meio"
+  },
+  {
+   "w": "perto",
+   "s": 5.33,
+   "e": 5.65,
+   "trecho": "meio"
+  },
+  {
+   "w": "da",
+   "s": 5.65,
+   "e": 5.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "câmera,",
+   "s": 5.79,
+   "e": 6.11,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 6.33,
+   "e": 6.45,
+   "trecho": "meio"
+  },
+  {
+   "w": "celular",
+   "s": 6.45,
+   "e": 6.75,
+   "trecho": "meio"
+  },
+  {
+   "w": "fica",
+   "s": 6.75,
+   "e": 6.97,
+   "trecho": "meio"
+  },
+  {
+   "w": "em",
+   "s": 6.97,
+   "e": 7.11,
+   "trecho": "meio"
+  },
+  {
+   "w": "dúvida.",
+   "s": 7.11,
+   "e": 7.41,
+   "trecho": "meio"
+  },
+  {
+   "w": "Foca",
+   "s": 7.69,
+   "e": 7.97,
+   "trecho": "meio"
+  },
+  {
+   "w": "no",
+   "s": 7.97,
+   "e": 8.07,
+   "trecho": "meio"
+  },
+  {
+   "w": "seu",
+   "s": 8.07,
+   "e": 8.21,
+   "trecho": "meio"
+  },
+  {
+   "w": "rosto,",
+   "s": 8.21,
+   "e": 8.59,
+   "trecho": "meio"
+  },
+  {
+   "w": "depois",
+   "s": 8.75,
+   "e": 9.01,
+   "trecho": "meio"
+  },
+  {
+   "w": "no",
+   "s": 9.01,
+   "e": 9.15,
+   "trecho": "meio"
+  },
+  {
+   "w": "bolo,",
+   "s": 9.15,
+   "e": 9.43,
+   "trecho": "meio"
+  },
+  {
+   "w": "e",
+   "s": 9.53,
+   "e": 9.71,
+   "trecho": "meio"
+  },
+  {
+   "w": "a",
+   "s": 9.71,
+   "e": 9.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "imagem",
+   "s": 9.79,
+   "e": 10.07,
+   "trecho": "meio"
+  },
+  {
+   "w": "fica",
+   "s": 10.07,
+   "e": 10.37,
+   "trecho": "meio"
+  },
+  {
+   "w": "indo",
+   "s": 10.37,
+   "e": 10.65,
+   "trecho": "meio"
+  },
+  {
+   "w": "e",
+   "s": 10.65,
+   "e": 10.75,
+   "trecho": "meio"
+  },
+  {
+   "w": "voltando.",
+   "s": 10.75,
+   "e": 11.17,
+   "trecho": "meio"
+  },
+  {
+   "w": "Primeira",
+   "s": 11.43,
+   "e": 11.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "dica:",
+   "s": 11.79,
+   "e": 12.07,
+   "trecho": "meio"
+  },
+  {
+   "w": "na",
+   "s": 12.27,
+   "e": 12.49,
+   "trecho": "meio"
+  },
+  {
+   "w": "câmera",
+   "s": 12.49,
+   "e": 12.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "do",
+   "s": 12.79,
+   "e": 12.91,
+   "trecho": "meio"
+  },
+  {
+   "w": "celular,",
+   "s": 12.91,
+   "e": 13.25,
+   "trecho": "meio"
+  },
+  {
+   "w": "antes",
+   "s": 13.51,
+   "e": 13.73,
+   "trecho": "meio"
+  },
+  {
+   "w": "de",
+   "s": 13.73,
+   "e": 13.87,
+   "trecho": "meio"
+  },
+  {
+   "w": "gravar,",
+   "s": 13.87,
+   "e": 14.25,
+   "trecho": "meio"
+  },
+  {
+   "w": "toca",
+   "s": 14.43,
+   "e": 14.67,
+   "trecho": "meio"
+  },
+  {
+   "w": "e",
+   "s": 14.67,
+   "e": 14.87,
+   "trecho": "meio"
+  },
+  {
+   "w": "segura",
+   "s": 14.87,
+   "e": 15.27,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 15.27,
+   "e": 15.35,
+   "trecho": "meio"
+  },
+  {
+   "w": "dedo",
+   "s": 15.35,
+   "e": 15.55,
+   "trecho": "meio"
+  },
+  {
+   "w": "em",
+   "s": 15.55,
+   "e": 15.71,
+   "trecho": "meio"
+  },
+  {
+   "w": "cima",
+   "s": 15.71,
+   "e": 15.89,
+   "trecho": "meio"
+  },
+  {
+   "w": "do",
+   "s": 15.89,
+   "e": 16.01,
+   "trecho": "meio"
+  },
+  {
+   "w": "bolo,",
+   "s": 16.01,
+   "e": 16.27,
+   "trecho": "meio"
+  },
+  {
+   "w": "até",
+   "s": 16.39,
+   "e": 16.65,
+   "trecho": "meio"
+  },
+  {
+   "w": "travar",
+   "s": 16.65,
+   "e": 16.99,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 16.99,
+   "e": 17.09,
+   "trecho": "meio"
+  },
+  {
+   "w": "foco.",
+   "s": 17.09,
+   "e": 17.35,
+   "trecho": "meio"
+  },
+  {
+   "w": "Segunda:",
+   "s": 17.69,
+   "e": 18.07,
+   "trecho": "meio"
+  },
+  {
+   "w": "não",
+   "s": 18.37,
+   "e": 18.71,
+   "trecho": "meio"
+  },
+  {
+   "w": "encosta",
+   "s": 18.71,
+   "e": 19.19,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 19.19,
+   "e": 19.29,
+   "trecho": "meio"
+  },
+  {
+   "w": "bolo",
+   "s": 19.29,
+   "e": 19.45,
+   "trecho": "meio"
+  },
+  {
+   "w": "na",
+   "s": 19.45,
+   "e": 19.57,
+   "trecho": "meio"
+  },
+  {
+   "w": "lente.",
+   "s": 19.57,
+   "e": 19.91,
+   "trecho": "meio"
+  },
+  {
+   "w": "Deixa",
+   "s": 20.21,
+   "e": 20.43,
+   "trecho": "meio"
+  },
+  {
+   "w": "um",
+   "s": 20.43,
+   "e": 20.55,
+   "trecho": "meio"
+  },
+  {
+   "w": "palmo",
+   "s": 20.55,
+   "e": 20.85,
+   "trecho": "meio"
+  },
+  {
+   "w": "de",
+   "s": 20.85,
+   "e": 20.95,
+   "trecho": "meio"
+  },
+  {
+   "w": "distância.",
+   "s": 20.95,
+   "e": 21.43,
+   "trecho": "meio"
+  },
+  {
+   "w": "Perto",
+   "s": 21.65,
+   "e": 21.95,
+   "trecho": "meio"
+  },
+  {
+   "w": "demais,",
+   "s": 21.95,
+   "e": 22.25,
+   "trecho": "meio"
+  },
+  {
+   "w": "a",
+   "s": 22.47,
+   "e": 22.59,
+   "trecho": "meio"
+  },
+  {
+   "w": "câmera",
+   "s": 22.59,
+   "e": 22.83,
+   "trecho": "meio"
+  },
+  {
+   "w": "não",
+   "s": 22.83,
+   "e": 23.07,
+   "trecho": "meio"
+  },
+  {
+   "w": "consegue",
+   "s": 23.07,
+   "e": 23.43,
+   "trecho": "meio"
+  },
+  {
+   "w": "focar.",
+   "s": 23.43,
+   "e": 23.73,
+   "trecho": "meio"
+  },
+  {
+   "w": "E",
+   "s": 23.91,
+   "e": 24.13,
+   "trecho": "meio"
+  },
+  {
+   "w": "se",
+   "s": 24.13,
+   "e": 24.25,
+   "trecho": "meio"
+  },
+  {
+   "w": "gravar",
+   "s": 24.25,
+   "e": 24.61,
+   "trecho": "meio"
+  },
+  {
+   "w": "já",
+   "s": 24.61,
+   "e": 24.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "dá",
+   "s": 24.79,
+   "e": 24.97,
+   "trecho": "meio"
+  },
+  {
+   "w": "trabalho,",
+   "s": 24.97,
+   "e": 25.45,
+   "trecho": "meio"
+  },
+  {
+   "w": "postar",
+   "s": 25.61,
+   "e": 26.11,
+   "trecho": "meio"
+  },
+  {
+   "w": "não",
+   "s": 26.11,
+   "e": 26.39,
+   "trecho": "meio"
+  },
+  {
+   "w": "precisa",
+   "s": 26.39,
+   "e": 26.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "dar.",
+   "s": 26.79,
+   "e": 26.99,
+   "trecho": "meio"
+  },
+  {
+   "w": "O",
+   "s": 27.35,
+   "e": 27.59,
+   "trecho": "meio"
+  },
+  {
+   "w": "Digo",
+   "s": 27.59,
+   "e": 27.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "Social",
+   "s": 27.79,
+   "e": 28.05,
+   "trecho": "meio"
+  },
+  {
+   "w": "é",
+   "s": 28.05,
+   "e": 28.31,
+   "trecho": "meio"
+  },
+  {
+   "w": "um",
+   "s": 28.31,
+   "e": 28.41,
+   "trecho": "meio"
+  },
+  {
+   "w": "site",
+   "s": 28.41,
+   "e": 28.65,
+   "trecho": "meio"
+  },
+  {
+   "w": "que",
+   "s": 28.65,
+   "e": 28.79,
+   "trecho": "meio"
+  },
+  {
+   "w": "sugere",
+   "s": 28.79,
+   "e": 29.19,
+   "trecho": "meio"
+  },
+  {
+   "w": "o",
+   "s": 29.19,
+   "e": 29.31,
+   "trecho": "meio"
+  },
+  {
+   "w": "post,",
+   "s": 29.31,
+   "e": 29.57,
+   "trecho": "meio"
+  },
+  {
+   "w": "escreve",
+   "s": 29.77,
+   "e": 30.15,
+   "trecho": "meio"
+  },
+  {
+   "w": "a",
+   "s": 30.15,
+   "e": 30.23,
+   "trecho": "meio"
+  },
+  {
+   "w": "legenda",
+   "s": 30.23,
+   "e": 30.59,
+   "trecho": "meio"
+  },
+  {
+   "w": "e",
+   "s": 30.59,
+   "e": 30.77,
+   "trecho": "meio"
+  },
+  {
+   "w": "agenda",
+   "s": 30.77,
+   "e": 31.17,
+   "trecho": "meio"
+  },
+  {
+   "w": "pra",
+   "s": 31.17,
+   "e": 31.31,
+   "trecho": "meio"
+  },
+  {
+   "w": "você.",
+   "s": 31.31,
+   "e": 31.57,
+   "trecho": "meio"
+  },
+  {
+   "w": "Você",
+   "s": 31.91,
+   "e": 32.31,
+   "trecho": "meio"
+  },
+  {
+   "w": "só",
+   "s": 32.31,
+   "e": 32.63,
+   "trecho": "meio"
+  },
+  {
+   "w": "aprova.",
+   "s": 32.63,
+   "e": 33.01,
+   "trecho": "meio"
+  },
+  {
+   "w": "Acesse",
+   "s": 33.01,
+   "e": 33.95,
+   "trecho": "meio"
+  },
+  {
+   "w": "digosocial.com",
+   "s": 33.95,
+   "e": 35.19,
+   "trecho": "meio"
+  },
+  {
+   "w": "Se",
+   "s": 35.334,
+   "e": 35.494,
+   "trecho": "b"
+  },
+  {
+   "w": "essa",
+   "s": 35.494,
+   "e": 35.694,
+   "trecho": "b"
+  },
+  {
+   "w": "dica",
+   "s": 35.694,
+   "e": 35.934,
+   "trecho": "b"
+  },
+  {
+   "w": "te",
+   "s": 35.934,
+   "e": 36.054,
+   "trecho": "b"
+  },
+  {
+   "w": "ajudou,",
+   "s": 36.054,
+   "e": 36.414,
+   "trecho": "b"
+  },
+  {
+   "w": "segue",
+   "s": 36.614,
+   "e": 36.994,
+   "trecho": "b"
+  },
+  {
+   "w": "o",
+   "s": 36.994,
+   "e": 37.154,
+   "trecho": "b"
+  },
+  {
+   "w": "Digo",
+   "s": 37.154,
+   "e": 37.334,
+   "trecho": "b"
+  },
+  {
+   "w": "Social.",
+   "s": 37.334,
+   "e": 37.694,
+   "trecho": "b"
+  },
+  {
+   "w": "Toda",
+   "s": 37.974,
+   "e": 38.394,
+   "trecho": "b"
+  },
+  {
+   "w": "semana",
+   "s": 38.394,
+   "e": 38.654,
+   "trecho": "b"
+  },
+  {
+   "w": "tem",
+   "s": 38.654,
+   "e": 38.914,
+   "trecho": "b"
+  },
+  {
+   "w": "mais.",
+   "s": 38.914,
+   "e": 39.174,
+   "trecho": "b"
+  }
+ ]
+}
