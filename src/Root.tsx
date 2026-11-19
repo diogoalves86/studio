@@ -77,6 +77,7 @@ import {LegendaEmBloco, LEGENDA_EM_BLOCO_DURACAO} from './videos/legenda-em-bloc
 import {TravaOFoco, TRAVA_O_FOCO_DURACAO} from './videos/trava-o-foco';
 import {Colaboracao, COLABORACAO_DURACAO} from './videos/colaboracao';
 import {PraAmanha, PRA_AMANHA_DURACAO} from './videos/pra-amanha';
+import {HorarioAtivo, HORARIO_ATIVO_DURACAO} from './videos/horario-ativo';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -309,6 +310,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="076-pra-amanha">
       <Composition id="PraAmanha" component={PraAmanha} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(PRA_AMANHA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="077-horario-ativo">
+      <Composition id="HorarioAtivo" component={HorarioAtivo} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(HORARIO_ATIVO_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
