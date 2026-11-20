@@ -1,0 +1,38 @@
+{
+ "saida": "video/narracao.wav",
+ "mapa": "transcricao/narracao",
+ "trechos": [
+  {
+   "nome": "a0",
+   "audio": "hf/voz_gancho0_ritmo.wav",
+   "transcricao": "transcricao/voz_gancho0_ritmo"
+  },
+  {
+   "nome": "a",
+   "audio": "hf/voz_ganchoA_ritmo.wav",
+   "transcricao": "transcricao/voz_ganchoA_ritmo"
+  },
+  {
+   "nome": "meio",
+   "audio": "hf/voz_meio_ritmo.wav",
+   "transcricao": "transcricao/voz_meio_ritmo"
+  },
+  {
+   "nome": "b",
+   "audio": "hf/voz_cta_ritmo.wav",
+   "transcricao": "transcricao/voz_cta_ritmo"
+  }
+ ],
+ "clipes": {
+  "a": {
+   "video": "hf/avatar_A.mp4",
+   "transcricao": "transcricao/avatar_A",
+   "saida": "hf/sync_A.mp4"
+  },
+  "b": {
+   "video": "hf/avatar_B.mp4",
+   "transcricao": "transcricao/avatar_B",
+   "saida": "hf/sync_B.mp4"
+  }
+ }
+}
