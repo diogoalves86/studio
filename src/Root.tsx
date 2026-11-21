@@ -81,6 +81,7 @@ import {HorarioAtivo, HORARIO_ATIVO_DURACAO} from './videos/horario-ativo';
 import {TextoQueNinguemLe, TEXTO_QUE_NINGUEM_LE_DURACAO} from './videos/texto-que-ninguem-le';
 import {LuzMisturada, LUZ_MISTURADA_DURACAO} from './videos/luz-misturada';
 import {ResumoDoPedido, RESUMO_DO_PEDIDO_DURACAO} from './videos/resumo-do-pedido';
+import {ReelsDeTresMinutos, REELS_DE_TRES_MINUTOS_DURACAO} from './videos/reels-de-tres-minutos';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -325,6 +326,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="080-resumo-do-pedido">
       <Composition id="ResumoDoPedido" component={ResumoDoPedido} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(RESUMO_DO_PEDIDO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="081-reels-de-tres-minutos">
+      <Composition id="ReelsDeTresMinutos" component={ReelsDeTresMinutos} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(REELS_DE_TRES_MINUTOS_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
