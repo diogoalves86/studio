@@ -87,6 +87,7 @@ import {PrimeiroStory, PRIMEIRO_STORY_DURACAO} from './videos/primeiro-story';
 import {LinkDoWhatsapp, LINK_DO_WHATSAPP_DURACAO} from './videos/link-do-whatsapp';
 import {PraUmaPessoaSo, PRA_UMA_PESSOA_SO_DURACAO} from './videos/pra-uma-pessoa-so';
 import {EnergiaNaCamera, ENERGIA_NA_CAMERA_DURACAO} from './videos/energia-na-camera';
+import {AceleraOParado, ACELERA_O_PARADO_DURACAO} from './videos/acelera-o-parado';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -349,6 +350,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="086-energia-na-camera">
       <Composition id="EnergiaNaCamera" component={EnergiaNaCamera} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(ENERGIA_NA_CAMERA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="087-acelera-o-parado">
+      <Composition id="AceleraOParado" component={AceleraOParado} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(ACELERA_O_PARADO_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
