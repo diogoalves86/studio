@@ -93,6 +93,7 @@ import {QuemFaz, QUEM_FAZ_DURACAO} from './videos/quem-faz';
 import {ForaDoHorario, FORA_DO_HORARIO_DURACAO} from './videos/fora-do-horario';
 import {PrateleiraTorta, PRATELEIRA_TORTA_DURACAO} from './videos/prateleira-torta';
 import {NomeQueNinguemBusca, NOME_QUE_NINGUEM_BUSCA_DURACAO} from './videos/nome-que-ninguem-busca';
+import {NatalDataLimite, NATAL_DATA_LIMITE_DURACAO} from './videos/natal-data-limite';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -373,6 +374,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="092-nome-que-ninguem-busca">
       <Composition id="NomeQueNinguemBusca" component={NomeQueNinguemBusca} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(NOME_QUE_NINGUEM_BUSCA_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="093-natal-data-limite">
+      <Composition id="NatalDataLimite" component={NatalDataLimite} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(NATAL_DATA_LIMITE_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
