@@ -95,6 +95,7 @@ import {PrateleiraTorta, PRATELEIRA_TORTA_DURACAO} from './videos/prateleira-tor
 import {NomeQueNinguemBusca, NOME_QUE_NINGUEM_BUSCA_DURACAO} from './videos/nome-que-ninguem-busca';
 import {NatalDataLimite, NATAL_DATA_LIMITE_DURACAO} from './videos/natal-data-limite';
 import {VinhetaNoComeco, VINHETA_NO_COMECO_DURACAO} from './videos/vinheta-no-comeco';
+import {DepoisDaEntrega, DEPOIS_DA_ENTREGA_DURACAO} from './videos/depois-da-entrega';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -381,6 +382,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="094-vinheta-no-comeco">
       <Composition id="VinhetaNoComeco" component={VinhetaNoComeco} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(VINHETA_NO_COMECO_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="095-depois-da-entrega">
+      <Composition id="DepoisDaEntrega" component={DepoisDaEntrega} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(DEPOIS_DA_ENTREGA_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
