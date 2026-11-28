@@ -97,6 +97,7 @@ import {NatalDataLimite, NATAL_DATA_LIMITE_DURACAO} from './videos/natal-data-li
 import {VinhetaNoComeco, VINHETA_NO_COMECO_DURACAO} from './videos/vinheta-no-comeco';
 import {DepoisDaEntrega, DEPOIS_DA_ENTREGA_DURACAO} from './videos/depois-da-entrega';
 import {ReflexoNosOculos, REFLEXO_NOS_OCULOS_DURACAO} from './videos/reflexo-nos-oculos';
+import {LegendaNaFala, LEGENDA_NA_FALA_DURACAO} from './videos/legenda-na-fala';
 import {NaMinhaMaquina, MAQUINA_DURACAO} from './videos/na-minha-maquina';
 import {CarrosIngleses90, CarrosIngleses90En, CarrosIngleses90Thumb, CarrosIngleses90ThumbEn, CARROS90_DURACAO, CARROS90_EN_DURACAO, CARROS90_FPS} from './videos/carros-ingleses-90';
 
@@ -389,6 +390,9 @@ export const RemotionRoot: React.FC = () => (
     </Folder>
     <Folder name="096-reflexo-nos-oculos">
       <Composition id="ReflexoNosOculos" component={ReflexoNosOculos} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(REFLEXO_NOS_OCULOS_DURACAO * FPS)} />
+    </Folder>
+    <Folder name="097-legenda-na-fala">
+      <Composition id="LegendaNaFala" component={LegendaNaFala} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(LEGENDA_NA_FALA_DURACAO * FPS)} />
     </Folder>
     <Folder name="059-carros-ingleses-anos-90">
       <Composition id="CarrosIngleses90" component={CarrosIngleses90} width={1920} height={1080} fps={CARROS90_FPS} durationInFrames={Math.ceil(CARROS90_DURACAO * CARROS90_FPS)} />
